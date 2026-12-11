@@ -1,17 +1,20 @@
+# Basic Site Settings
 locale                   : "pt-BR"
-site_theme               : "mint" 
+site_theme               : "mint"
 title                    : "Prof. Tiago Leão"
 title_separator          : "-"
 name                     : &name "Prof. Tiago Leão"
 description              : &description "Este espaço é dedicado ao Ensino de Ciências e a Formação de Professores"
-url                      : "https://professortiagoleao.github.io" 
-baseurl                  : "" 
+url                      : "https://professortiagoleao.github.io"
+baseurl                  : ""
 repository               : "professortiagoleao/professortiagoleao.github.io"
 
+# Site Author
 author:
-  avatar           : "profile.png" 
+  # Biographic information
+  avatar           : "profile.png"
   name             : "Prof. Tiago Leão"
-  pronouns         :   
+  pronouns         : 
   bio              : "Este espaço é dedicado ao Ensino de Ciências e a Formação de Professores"
   location         : "Maria da Fé - MG"
   employer         : "Universidade Federal de Itajubá"
@@ -19,19 +22,55 @@ author:
   email            : "tiagoleao@unifei.edu.br" 
 
   # Academic websites
+  academia         : 
+  arxiv            : 
   googlescholar    : "https://busca-cv-lattes.cnpq.br/curriculo/4129834031607295" 
+  inspire-hep      : 
+  impactstory      : 
   orcid            : "https://orcid.org/0000-0002-8800-9901" 
-  pubmed           : "" 
+  semantic         : 
+  ssrn             : 
+  pubmed           : 
+  researchgate     : 
+  scopus           : 
+  zotero           : 
 
   # Repositories and software development
-  github           : "professortiagoleao" 
+  bitbucket        : 
+  codepen          : 
+  dribbble         : 
+  github           : "professortiagoleao"
+  kaggle           :   
+  stackoverflow    :     
 
   # Social media
+  artstation       : 
+  bluesky          : 
+  facebook         : 
+  flickr           : 
+  foursquare       : 
+  goodreads        : 
+  google_plus      : 
+  keybase          : 
   instagram        : "prof_tiago_leao"
+  lastfm           : 
   linkedin         : 
-  
-# [Aqui no meio tem uma parte que você pode deixar como está, só não apague]
+  mastodon         : 
+  medium           : 
+  pinterest        : 
+  soundcloud       : 
+  steam            : 
+  telegram         : 
+  tumblr           : 
+  twitter          : 
+  vine             : 
+  weibo            : 
+  wikipedia        : 
+  xing             : 
+  youtube          : 
+  zhihu            : 
 
+# Publication Category
 publication_category:
   books:
     title: 'Livros'
@@ -40,4 +79,235 @@ publication_category:
   conferences:
     title: 'Artigos em Conferências'
 
-# [Deixe o resto do arquivo original do template como está, não apague!]
+# Site Settings
+teaser                   :  
+breadcrumbs              : false 
+words_per_minute         : 160
+future                   : true
+read_more                : "disabled" 
+talkmap_link             : false      
+comments:
+  provider               : 
+  disqus:
+    shortname            :
+  discourse:
+    server               : 
+  facebook:
+    appid                :
+    num_posts            : 
+    colorscheme          : 
+staticman:
+  allowedFields          : ['name', 'email', 'url', 'message']
+  branch                 : "gh-pages" 
+  commitMessage          : "New comment."
+  filename               : comment-{@timestamp}
+  format                 : "yml"
+  moderation             : true
+  path                   : "_data/comments/{options.slug}"
+  requiredFields         : ['name', 'email', 'message']
+  transforms:
+    email                : "md5"
+  generatedFields:
+    date:
+      type               : "date"
+      options:
+        format           : "iso8601" 
+atom_feed:
+  hide                   : false     
+  path                   : 
+
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+alexa_site_verification  :
+yandex_site_verification :
+
+# Social Sharing
+twitter:
+  username               : &twitter
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+og_image                 : og-image.png   
+og_description           :  
+social:
+  type                   : 
+  name                   : 
+  links: 
+
+# Analytics
+analytics:
+  provider               :  "false" 
+  google:
+    tracking_id          :
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - CHANGELOG
+  - Capfile
+  - config
+  - Dockerfile
+  - Gemfile
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - Rakefile
+  - README
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  header_links: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# These settings control the types of collections used by the template
+collections:
+  teaching:
+    output: true
+    permalink: /:collection/:path/
+  publications:
+    output: true
+    permalink: /:collection/:path/
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+  talks:
+    output: true
+    permalink: /:collection/:path/
+
+# These settings control how pages and collections are included in the site
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  # _teaching
+  - scope:
+      path: ""
+      type: teaching
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  # _publications
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  # _portfolio
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: true
+  # _talks
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed 
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Etc/UTC 
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Archives
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# HTML Compression
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+  ignore:
+    envs: development
