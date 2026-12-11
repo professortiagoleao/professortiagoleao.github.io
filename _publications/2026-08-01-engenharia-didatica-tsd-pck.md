@@ -7,7 +7,7 @@ excerpt: 'Este artigo teórico propõe um modelo integrador para a formação in
 date: 2026-08-10
 venue: 'Revista Ibero-Americana de Humanidades, Ciências e Educação'
 paperurl: 'https://periodicorease.pro.br/rease/pt_BR/article/view/29406'
-citation: 'BANABÉ, Tiago Leão. Engenharia Didática, Teoria das Situações Didáticas e PCK: Um Modelo Integrador para a Formação de Professores de Física e Matemática. <i>Revista Ibero-Americana de Humanidades, Ciências e Educação</i>, [S. l.], v. 12, n. 8, p. e29406, 2026. DOI: 10.51891/rease.v12i8.29406. Disponível em: <a href="https://periodicorease.pro.br/rease/pt_BR/article/view/29406" target="_blank">REASE</a>. Acesso em: 11 dez. 2026.'
+citation: 'BARNABÉ, Tiago Leão. Engenharia Didática, Teoria das Situações Didáticas e PCK: Um Modelo Integrador para a Formação de Professores de Física e Matemática. <i>Revista Ibero-Americana de Humanidades, Ciências e Educação</i>, [S. l.], v. 12, n. 8, p. 1-22, 2026. DOI: 10.51891/rease.v12i8.29406. Disponível em: <a href="https://periodicorease.pro.br/rease/pt_BR/article/view/29406" target="_blank">REASE</a>. Acesso em: 11 dez. 2026.'
 ---
 
 ## Resumo
