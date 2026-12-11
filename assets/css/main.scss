@@ -32,6 +32,14 @@
 
     "layout/forms",
 
+   /* --- Customização do Rodapé --- */
+.page__footer {
+  background-color: transparent !important; /* Remove o fundo colorido */
+  border-top: 1px solid #ddd; /* Adiciona uma linha sutil de separação */
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
     "layout/page",
     "layout/archive",
     "layout/sidebar"
