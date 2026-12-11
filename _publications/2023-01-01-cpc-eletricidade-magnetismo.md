@@ -7,7 +7,7 @@ excerpt: 'Este trabalho se propõe a investigar os elementos do Conhecimento Ped
 date: 2025-04-25
 venue: 'Ensino & Pesquisa'
 paperurl: 'https://periodicos.unespar.edu.br/ensinoepesquisa/pt_BR/article/view/8689'
-citation: 'LEÃO, Tiago. Conhecimentos pedagógicos de conteúdo para o ensino de física expressos em materiais didáticos produzidos por licenciandos sobre eletricidade e magnetismo. <i>Ensino & Pesquisa</i>, [S. l.], v. X, n. Y, p. XX-XX, 2023. Disponível em: <a href="https://periodicos.unespar.edu.br/ensinoepesquisa/pt_BR/article/view/8689" target="_blank">UNESPAR</a>. Acesso em: 11 dez. 2026.'
+citation: 'BARNABÉ, Tiago Leão; SILVA, João Ricardo Neves da; SILVA, Agenor Pina da. Conhecimentos pedagógicos de conteúdo para o ensino de física expressos em materiais didáticos produzidos por licenciandos sobre eletricidade e magnetismo. <i>Ensino & Pesquisa</i>, [S. l.], v. 23, n. 1, p. e8689, 2025. DOI: 10.33871/23594381.2025.23.1.8689. Disponível em: <a href="https://periodicos.unespar.edu.br/ensinoepesquisa/pt_BR/article/view/8689" target="_blank">UNESPAR</a>. Acesso em: 11 dez. 2026.'
 ---
 
 ## Resumo
