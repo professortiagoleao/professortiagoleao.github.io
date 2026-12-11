@@ -1,25 +1,22 @@
-{% include base_path %}
+<!-- start custom footer snippets -->
+<div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 30px; flex-wrap: wrap; text-align: center; padding: 15px 0; font-size: 0.9em;">
+  
+  <!-- Instagram -->
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <span style="font-weight: bold; color: #333;">Acompanhe:</span>
+    <a href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer" style="color: #E1306C; text-decoration: none; font-weight: bold;">
+      📸 @prof_tiago_leao
+    </a>
+  </div>
 
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
-    {% endif %}
-    {% if site.author.github %}
-      <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="https://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-    {% if site.atom_feed.hide != true %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
-    {% endif %}
-  </ul>
-</div>
-{% endif %}
+  <!-- Pix QR Code -->
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <span style="font-weight: bold; color: #333;">Apoie via Pix:</span>
+    <div style="background-color: white; padding: 5px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">
+      <!-- Reduzi o QR Code para 70x70 -->
+      <img src="/images/pix-qr.png" alt="QR Code Pix" style="width: 70px; height: 70px; display: block;">
+    </div>
+  </div>
 
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
-  Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a>
 </div>
+<!-- end custom footer snippets -->
