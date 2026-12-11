@@ -2,9 +2,6 @@
 permalink: /
 title: "Bem-vindo(a) ao meu espaço virtual!"
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
 
 Este site foi criado com o propósito de ser um repositório de livre acesso a materiais de estudo, atividades e conteúdos científicos. Acredito no poder da democratização do conhecimento e, por isso, disponibilizo aqui recursos que visam contribuir não apenas com professores e alunos, mas com o fortalecimento da **alfabetização científica** e da **formação de professores** em nosso país.
