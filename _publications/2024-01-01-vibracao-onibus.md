@@ -7,7 +7,7 @@ excerpt: 'A vibração de corpo-inteiro (VCI) está presente em diversos veícul
 date: 2016-03-01
 venue: 'Journal of Transport Literature'
 paperurl: 'https://www.scielo.br/j/jtl/a/53RYjDLzZt3TDhnkQx4pZmr/?lang=pt'
-citation: 'LEÃO, Tiago. Avaliação da exposição de condutores e passageiros à vibração de corpo-inteiro em ônibus urbanos. <i>Journal of Transport Literature</i>, [S. l.], v. X, n. Y, p. XX-XX, 2024. Disponível em: <a href="https://www.scielo.br/j/jtl/a/53RYjDLzZt3TDhnkQx4pZmr/?lang=pt" target="_blank">SciELO</a>. Acesso em: 11 dez. 2026.'
+citation: 'FIGUEIREDO, Marilu Alcântara de Melo; SILVA, Luiz Felipe; BARNABÉ, Tiago Leão. Transporte coletivo: vibração de corpo-inteiro e conforto de passageiros, motoristas e cobradores. <i>Journal of Transport Literature</i>, [S. l.], v. 10, n. 1, p. 35-39, 2016. DOI: 10.1590/2238-1031.jtl.v10n1a7. Disponível em: <a href="https://www.scielo.br/j/jtl/a/53RYjDLzZt3TDhnkQx4pZmr/?lang=pt" target="_blank">SciELO</a>. Acesso em: 11 dez. 2026.'
 ---
 
 ## Resumo
