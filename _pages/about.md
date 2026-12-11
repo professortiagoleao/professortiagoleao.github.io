@@ -19,13 +19,15 @@ Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Po
 
 Escolha por onde começar a navegar:
 
-*   📚 **[Publicações](/Publicações/):** Minhas principais publicações em periódicos ao longo da minha trajetória acadêmica, bem como minha dissetação de mestrado.
-*  🔬 **[Questões](/Questões/):** Serão disponilizadas questões de Física e Matemática, do básico ao avançado.
-*   🔬 **[Física](/Física/):** Conteúdos de Física básica a avançada.
-*   🔬 **[Matemática](/Matemática/):** Conteúdos de Matemática básica a avançada.
-*   📝 **[Resumos](/Resumos/):** Resumos de blocos de conteúdos para concursos, ENEM, olimpíadas e vestibulares.
-*   🎓 **[Textos](/Textos/):** Textos sobre as artiulações entre a Ciência, Tecnologia, Sociedade e Meio Ambiente.
-*    **[Para Professores](/Para Professores/):** Recursos voltados a prática docente, ferramentas que auxiliam o professor em sua prática cotidiana.
+Escolha por onde começar a navegar:
+
+*   <i class="fas fa-file-signature" style="color: #00e5c3;"></i> **[Publicações](/publications/):** Explore meus artigos científicos, ensaios teóricos e minha dissertação de mestrado, com links diretos para acesso aos textos completos.
+*   <i class="fas fa-tasks" style="color: #00e5c3;"></i> **[Questões](/questoes/):** Banco de questões de Física e Matemática, organizadas do nível básico ao avançado, para apoiar seus estudos e avaliações.
+*   <i class="fas fa-atom" style="color: #00e5c3;"></i> **[Física](/fisica/):** Acesse materiais, resumos e conteúdos didáticos de Física, desde os fundamentos até os tópicos mais avançados.
+*   <i class="fas fa-square-root-alt" style="color: #00e5c3;"></i> **[Matemática](/matematica/):** Materiais de estudo e conteúdos de Matemática, abrangendo desde a base fundamental até tópicos avançados.
+*   <i class="fas fa-scroll" style="color: #00e5c3;"></i> **[Resumos](/resumos/):** Resumos estratégicos e objetivos de blocos de conteúdos essenciais para concursos, ENEM, olimpíadas e vestibulares.
+*   <i class="fas fa-pen-nib" style="color: #00e5c3;"></i> **[Textos](/textos/):** Ensaios e reflexões sobre as articulações entre Ciência, Tecnologia, Sociedade e Meio Ambiente (CTSA).
+*   <i class="fas fa-chalkboard-teacher" style="color: #00e5c3;"></i> **[Para Professores](/para-professores/):** Materiais de apoio, ferramentas e recursos didáticos focados no desenvolvimento da prática docente e na formação de professores.
 
 ## Áreas de Interesse e Pesquisa
 
