@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/vibracao-corpo-inteiro-onibus
 excerpt: 'A vibração de corpo-inteiro (VCI) está presente em diversos veículos, incluindo os ônibus urbanos. A exposição excessiva está associada ao risco de distúrbios na região lombar.'
-date: 2024-01-01
+date: 2016-03-01
 venue: 'Journal of Transport Literature'
 paperurl: 'https://www.scielo.br/j/jtl/a/53RYjDLzZt3TDhnkQx4pZmr/?lang=pt'
 citation: 'LEÃO, Tiago. Avaliação da exposição de condutores e passageiros à vibração de corpo-inteiro em ônibus urbanos. <i>Journal of Transport Literature</i>, [S. l.], v. X, n. Y, p. XX-XX, 2024. Disponível em: <a href="https://www.scielo.br/j/jtl/a/53RYjDLzZt3TDhnkQx4pZmr/?lang=pt" target="_blank">SciELO</a>. Acesso em: 11 dez. 2026.'
