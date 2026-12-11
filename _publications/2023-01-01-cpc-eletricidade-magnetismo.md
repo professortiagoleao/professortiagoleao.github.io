@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/cpc-eletricidade-magnetismo
 excerpt: 'Este trabalho se propõe a investigar os elementos do Conhecimento Pedagógico de Conteúdo (CPC) expressos em materiais didáticos sobre os conteúdos de eletricidade e magnetismo, produzidos por licenciandos em física...'
-date: 2023-01-01
+date: 2025-04-25
 venue: 'Ensino & Pesquisa'
 paperurl: 'https://periodicos.unespar.edu.br/ensinoepesquisa/pt_BR/article/view/8689'
 citation: 'LEÃO, Tiago. Conhecimentos pedagógicos de conteúdo para o ensino de física expressos em materiais didáticos produzidos por licenciandos sobre eletricidade e magnetismo. <i>Ensino & Pesquisa</i>, [S. l.], v. X, n. Y, p. XX-XX, 2023. Disponível em: <a href="https://periodicos.unespar.edu.br/ensinoepesquisa/pt_BR/article/view/8689" target="_blank">UNESPAR</a>. Acesso em: 11 dez. 2026.'
