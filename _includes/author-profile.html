@@ -45,23 +45,16 @@
         <li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv ai-fw icon-pad-right"></i>arXiv</a></li>
       {% endif %}      
       {% if author.googlescholar %}
-        <li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
-      {% endif %}
-      {% if author.inspire-hep %}
-        <li><a href="{{ author.inspire-hep }}"><i class="ai ai-inspire ai-fw icon-pad-right"></i>INSPIRE-HEP</a></li>
-      {% endif %}      
-      {% if author.impactstory %}
-        <li><a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw icon-pad-right"></i>Impactstory</a></li>
-      {% endif %}
-        {% if author.lattes %}
+    <li><a href="{{ author.googlescholar }}" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
+  {% endif %}
+
+  {% if author.lattes %}
     <li><a href="{{ author.lattes }}" target="_blank"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Lattes</a></li>
   {% endif %}
-       {% if author.orcid %}
-    <li><a href="{{ author.orcid }}"><i class="ai ai-orcid"></i> ORCID</a></li>
-  {% endif %}
-      {% if author.pubmed %}
-        <li><a href="{{ author.pubmed }}"><i class="ai ai-pubmed ai-fw icon-pad-right"></i>PubMed</a></li>
-      {% endif %}                        
+
+  {% if author.orcid %}
+    <li><a href="{{ author.orcid }}" target="_blank"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a></li>
+  {% endif %}                       
       {% if author.researchgate %}
         <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate</a></li>
       {% endif %}
