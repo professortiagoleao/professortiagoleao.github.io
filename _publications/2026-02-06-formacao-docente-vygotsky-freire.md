@@ -7,7 +7,7 @@ excerpt: 'O presente estudo teve como objetivo analisar a influência das teoria
 date: 2026-02-06
 venue: 'Revista DCS'
 paperurl: 'https://ojs.revistadcs.com/index.php/revista/article/view/4505'
-citation: 'MENEZES, Nilton Cezar Rodrigues et al. Formação docente: a influência de Vygotsky e Paulo Freire para a formação de professores. <i>Revista DCS</i>, [S. l.], v. 23, n. 87, p. e4505, 2026. DOI: 10.54899/dcs.v23i87.4505. Disponível em: <a href="https://ojs.revistadcs.com/index.php/revista/article/view/4505" target="_blank">Revista DCS</a>. Acesso em: 11 dez. 2026.'
+citation: 'MENEZES, Nilton Cezar Rodrigues et al. Formação docente: a influência de Vygotsky e Paulo Freire para a formação de professores. <i>Revista DCS</i>, [S. l.], v. 23, n. 87, p. e4505, 2026. DOI: 10.54899/dcs.v23i87.4505. Disponível em: <a href="https://ojs.revistadcs.com/index.php/revista/article/view/4505" target="_blank">Revista DCS</a>. Acesso em: 11 dez. 2026.' 
 ---
 
 ## Resumo
