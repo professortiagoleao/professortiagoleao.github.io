@@ -7,7 +7,7 @@ excerpt: 'Este artigo teórico propõe uma integração sistemática entre as tr
 date: 2026-11-19
 venue: 'Investigações em Ensino de Ciências'
 paperurl: 'https://ienci.if.ufrgs.br/index.php/ienci/article/view/4665'
-citation: 'BANABÉ, Tiago Leão; JESUS, Ryan Thaíryk Silva de. Epistemologia da Profissão Docente: Conhecimentos Especializados e Prática Reflexiva no Ensino de Física. <i>Investigações em Ensino de Ciências</i>, [S. l.], v. 31, n. 3, p. 647-664, 2026. DOI: 10.22600/1518-8795.ienci/2026v31n3p647. Disponível em: <a href="https://ienci.if.ufrgs.br/index.php/ienci/article/view/4665" target="_blank">IENCI</a>. Acesso em: 11 dez. 2026.'
+citation: 'BARNABÉ, Tiago Leão; JESUS, Ryan Thaíryk Silva De. Epistemologia da Profissão Docente: Conhecimentos Especializados e Prática Reflexiva no Ensino de Física. <i>Investigações em Ensino de Ciências</i>, [S. l.], v. 31, n. 3, p. 647-664, 2026. DOI: 10.22600/1518-8795.ienci/2026v31n3p647. Disponível em: <a href="https://ienci.if.ufrgs.br/index.php/ienci/article/view/4665" target="_blank">IENCI</a>. Acesso em: 11 dez. 2026.'
 ---
 
 ## Resumo
