@@ -7,8 +7,7 @@ excerpt: 'Este ensaio teórico propõe o framework CPC-G (Conhecimento Pedagógi
 date: 2026-02-10
 venue: 'Revista Ibero-Americana de Humanidades, Ciências e Educação'
 paperurl: 'https://periodicorease.pro.br/rease/pt_BR/article/view/24039'
-citation: 'BANABÉ, Tiago Leão; JESUS, Ryan Thaíryk Silva de. Reconfigurações do Conhecimento Pedagógico de Conteúdo na Era das Inteligências Artificiais Generativas: Um Ensaio Teórico para o Ensino de Física e Química. <i>Revista Ibero-Americana de Humanidades, Ciências e Educação</i>, [S. l.], v. 12, n. 2, p. e24039, 2026. DOI: 10.51891/rease.v12i2.24039. Disponível em: <a href="https://periodicorease.pro.br/rease/pt_BR/article/view/24039" target="_blank">REASE</a>. Acesso em: 11 dez. 2026.'
----
+citation: 'BARNABÉ, Tiago Leão; JESUS, Ryan Thaíryk Silva de. Reconfigurações do Conhecimento Pedagógico de Conteúdo na Era das Inteligências Artificiais Generativas: Um Ensaio Teórico para o Ensino de Física e Química. <i>Revista Ibero-Americana de Humanidades, Ciências e Educação</i>, [S. l.], v. 12, n. 2, p. 1-20, 2026. DOI: 10.51891/rease.v12i2.24039. Disponível em: <a href="https://periodicorease.pro.br/rease/pt_BR/article/view/24039" target="_blank">REASE</a>. Acesso em: 11 dez. 2026.'
 
 ## Resumo
 
