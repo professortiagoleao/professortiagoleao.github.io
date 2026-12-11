@@ -72,13 +72,16 @@ author:
 
 # Publication Category
 publication_category:
+  theses:
+    title: 'Tese de Doutorado'
+  dissertations:
+    title: 'Dissertação de Mestrado'
   books:
     title: 'Livros'
   manuscripts:
     title: 'Artigos em Revistas'    
   conferences:
     title: 'Artigos em Conferências'
-
 # Site Settings
 teaser                   :  
 breadcrumbs              : false 
