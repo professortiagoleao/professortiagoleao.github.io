@@ -6,11 +6,6 @@ author_profile: true
 date: 2026-12-08
 ---
 
-<div style="text-align: center; margin-bottom: 30px;">
-  <h2 style="color: #00e5c3; font-weight: bold; margin-bottom: 5px;">Vagão de minério em plano inclinado</h2>
-  <p style="margin: 0;"><strong>Professor:</strong> Tiago Leão | <strong>Data:</strong> 8 de dezembro de 2026</p>
-</div>
-
 ---
 
 ## Enunciado
