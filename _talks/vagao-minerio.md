@@ -6,10 +6,6 @@ author_profile: true
 date: 2026-12-08
 ---
 
-<div style="text-align: center; margin-bottom: 30px;">
-  <h2 style="color: #00e5c3; font-weight: bold; margin-bottom: 5px;">Vagão de minério em plano inclinado</h2>
-  <p style="margin: 0;"><strong>Professor:</strong> Tiago Leão | <strong>Data:</strong> 8 de dezembro de 2026</p>
-</div>
 
 ---
 
@@ -49,15 +45,17 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
     <text x="125" y="225" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 125 225)">L₁</text>
     <text x="380" y="285" font-size="16" font-style="italic" fill="#333">L₂</text>
 
-    <!-- Vagão de Minério (Perfeitamente alinhado à rampa) -->
-    <g transform="translate(100, 213.75) rotate(-30)">
+    <!-- Vagão de Minério (Virado 180 Graus) -->
+    <g transform="translate(100, 213.75) rotate(-30) scale(-1, 1)">
       <!-- Corpo do vagão -->
       <rect x="-25" y="-30" width="50" height="30" fill="#2c3e50" rx="4" stroke="#000" stroke-width="1"/>
+      <!-- Frente do vagão (laranja) para notar a rotação -->
+      <rect x="-25" y="-30" width="10" height="15" fill="#e67e22" stroke="#000" stroke-width="1"/>
       <!-- Rodas -->
       <circle cx="-15" cy="0" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
       <circle cx="15" cy="0" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
-      <!-- Massa M -->
-      <text x="0" y="-40" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">M</text>
+      <!-- Massa M (com scale(-1, 1) para não ficar espelhado) -->
+      <text x="0" y="-40" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle" transform="scale(-1, 1)">M</text>
     </g>
 
     <!-- Amortecedor -->
