@@ -1,286 +1,52 @@
----
-title: "Vagão de minério em plano inclinado"
-layout: single
-permalink: /talks/vagao-minerio-plano-inclinado/
-author_profile: true
-date: 2026-12-08
----
-
-
----
-
-## Enunciado
-
-Um vagão de minério vazio possui massa $m_v = 600\ \mathrm{kg}$ e capacidade de carga $m_c = 8\ \mathrm{t}$ ($8000\ \mathrm{kg}$). Quando carregado, sua massa total é $M = 8600\ \mathrm{kg}$.
-
-O vagão carregado é abandonado do repouso no topo de um declive de ângulo $\theta = 30^\circ$ e percorre um trajeto total $D = 4\ \mathrm{km}$ até um amortecedor no ponto final. O percurso é dividido em duas partes:
-*   **Declive:** metade do percurso ($L_1 = 2000\ \mathrm{m}$), com coeficiente de atrito $\mu_1 = 0{,}06$.
-*   **Trecho plano:** a outra metade ($L_2 = 2000\ \mathrm{m}$), com coeficiente de atrito $\mu_2 = 0{,}10$.
-
-No ponto final, o vagão carregado é parado pelo amortecedor e a carga é liberada. Um mecanismo acoplado aplica um impulso em um vagão vazio (massa $m_v$) durante $\Delta t = 0{,}6\ \mathrm{s}$ para lançá-lo de volta ao topo. Na subida, o vagão vazio sofre atrito em todo o trajeto com coeficiente $\mu_r = 0{,}05$.
-
-Considere $g = 10\ \mathrm{m/s^2}$, $\sen 30^\circ = 0{,}5$ e $\cos 30^\circ = 0{,}87$.
-
-### Diagrama do Problema
-
 <div style="text-align: center; margin: 30px 0;">
-  <svg viewBox="0 0 600 320" width="100%" style="max-width: 550px; background-color: #fafafa; border-radius: 10px; border: 1px solid #ddd;">
-    <!-- Chão -->
+  <svg viewBox="0 0 600 320" width="100%" style="max-width: 550px; background-color: #fafafa; border-radius: 10px; border: 1px solid #ddd; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+    
+    <!-- Chão horizontal -->
     <line x1="20" y1="280" x2="580" y2="280" stroke="#333" stroke-width="3" />
     
-    <!-- Declive (Triângulo retângulo perfeito para 30 graus) -->
-    <polygon points="50,280 250,164 250,280" fill="#e8f5e9" stroke="#333" stroke-width="2" />
+    <!-- Rampa (Declive) perfeitamente desenhada -->
+    <polygon points="50,164 250,280 50,280" fill="#e8f5e9" stroke="#333" stroke-width="2" />
     
     <!-- Linha de altura tracejada -->
-    <line x1="250" y1="164" x2="250" y2="280" stroke="#999" stroke-width="2" stroke-dasharray="5,5" />
+    <line x1="50" y1="164" x2="50" y2="280" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5,5" />
     
-    <!-- Ângulo theta -->
+    <!-- Símbolo de ângulo reto na altura -->
+    <polyline points="50,270 60,270 60,280" fill="none" stroke="#7f8c8d" stroke-width="1" />
+
+    <!-- Ângulo Theta -->
     <path d="M 90 280 A 40 40 0 0 0 84.6 260" fill="none" stroke="#333" stroke-width="2" />
     <text x="100" y="265" font-size="18" font-style="italic" fill="#333">θ</text>
     
     <!-- Labels de distância e altura -->
-    <text x="260" y="225" font-size="16" font-style="italic" fill="#555">h</text>
-    <text x="140" y="210" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 140 210)">L₁</text>
-    <text x="400" y="265" font-size="16" font-style="italic" fill="#333">L₂</text>
+    <text x="30" y="225" font-size="16" font-style="italic" fill="#333">h</text>
+    <text x="115" y="195" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 115 195)">L₁</text>
+    <text x="380" y="265" font-size="16" font-style="italic" fill="#333">L₂</text>
     
-    <!-- Vagão carregado (bloco escuro alinhado com a rampa) -->
-    <g transform="translate(100, 245) rotate(-30)">
-      <rect x="-20" y="-15" width="40" height="30" fill="#333" rx="4" />
-      <text x="0" y="-25" font-size="14" fill="#333" text-anchor="middle">M</text>
+    <!-- Vagão de Minério (Bloco com rodas, alinhado à rampa) -->
+    <g transform="translate(90, 187) rotate(-30)">
+      <!-- Corpo do vagão -->
+      <path d="M -22 -12 L 22 -12 L 16 14 L -16 14 Z" fill="#2c3e50" stroke="#000" stroke-width="1.5" />
+      <!-- Rodas -->
+      <circle cx="-10" cy="16" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
+      <circle cx="10" cy="16" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
+      <!-- Eixos -->
+      <line x1="-10" y1="10" x2="-10" y2="16" stroke="#000" stroke-width="2"/>
+      <line x1="10" y1="10" x2="10" y2="16" stroke="#000" stroke-width="2"/>
+      <!-- Massa M -->
+      <text x="0" y="-20" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">M</text>
     </g>
     
-    <!-- Amortecedor no final -->
-    <rect x="520" y="260" width="20" height="20" fill="#00e5c3" rx="2" />
-    <line x1="530" y1="260" x2="530" y2="240" stroke="#333" stroke-width="2" />
-    <text x="490" y="235" font-size="12" fill="#333">Amortecedor</text>
+    <!-- Amortecedor (Parede e Mola) -->
+    <g transform="translate(510, 280)">
+      <!-- Parede fixa -->
+      <rect x="30" y="-80" width="20" height="80" fill="#7f8c8d" stroke="#333" stroke-width="1"/>
+      <!-- Mola -->
+      <path d="M 0 0 L 5 -10 L 10 0 L 15 -10 L 20 0 L 25 -10 L 30 -5" fill="none" stroke="#333" stroke-width="2" />
+      <!-- Prato do amortecedor -->
+      <line x1="-5" y1="-15" x2="-5" y2="5" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+      <!-- Label -->
+      <text x="15" y="-30" font-size="12" fill="#333" text-anchor="middle">Amortecedor</text>
+    </g>
+
   </svg>
 </div>
-
-## Calcule
-
-a) a altura $h$ do ponto de liberação em relação ao amortecedor;
-b) a velocidade $v_1$ do vagão carregado ao final do declive;
-c) a energia cinética $E_{c1}$ no fim do declive;
-d) a energia cinética $E_{c2}$ do vagão carregado no momento do impacto;
-e) o trabalho $W_{at2}$ realizado pela força de atrito no trecho plano;
-f) o impulso $I$ necessário para lançar o vagão vazio do ponto final até o topo;
-g) a força média $F_m$ aplicada ao vagão vazio durante os $0{,}6\ \mathrm{s}$;
-h) a energia cinética $E_{c3}$ do vagão vazio no início da subida do declive.
-
----
-
-## Dados
-
-$$
-\begin{aligned}
-m_v &= 600\ \mathrm{kg} && \text{(massa do vagão vazio)} \\
-m_c &= 8000\ \mathrm{kg} && \text{(massa da carga)} \\
-M &= m_v + m_c = 8600\ \mathrm{kg} && \text{(massa total carregado)} \\
-L_1 &= 2000\ \mathrm{m} && \text{(extensão do declive)} \\
-L_2 &= 2000\ \mathrm{m} && \text{(extensão do trecho plano)} \\
-\theta &= 30^\circ \\
-\mu_1 &= 0{,}06,\quad \mu_2 = 0{,}10,\quad \mu_r = 0{,}05 \\
-g &= 10\ \mathrm{m/s^2},\quad \sen 30^\circ = 0{,}5,\quad \cos 30^\circ = 0{,}87
-\end{aligned}
-$$
-
----
-
-<details style="margin-top: 30px; background-color: #f4f4f4; padding: 15px; border-radius: 8px; border-left: 4px solid #00e5c3; cursor: pointer;">
-  <summary style="font-size: 1.2em; font-weight: bold; color: #00e5c3; text-align: center; outline: none;">
-    👉 Clique aqui para ver a Resolução Completa
-  </summary>
-  
-  <div style="margin-top: 25px; padding-top: 15px; border-top: 1px solid #ccc;">
-
-A resolução utiliza o formalismo integral para o trabalho e o impulso:
-
-$$
-W = \int F\,dx, \qquad I = \int F\,dt.
-$$
-
-Como as forças são constantes em cada trecho, as integrais se reduzem a produtos, mas o método é geral.
-
-### a) Altura do ponto de liberação
-
-Parametrizando o declive por $s \in [0, L_1]$, a altura é a integral da componente vertical:
-
-$$
-h = \int_0^{L_1} \sen\theta \, ds = \sen\theta \int_0^{L_1} ds = L_1 \sen\theta.
-$$
-
-$$
-h = 2000 \cdot 0{,}5 = 1000\ \mathrm{m}.
-$$
-
-$$
-\boxed{h = 1000\ \mathrm{m}}
-$$
-
----
-
-### b) Velocidade do vagão carregado ao final do declive
-
-No declive, a força resultante ao longo de $s$ é constante:
-
-$$
-F_R = M g \sen\theta - \mu_1 M g \cos\theta.
-$$
-
-Pelo teorema trabalho–energia cinética:
-
-$$
-W_R = \int_0^{L_1} F_R \, ds = F_R \, L_1 = \frac{1}{2} M v_1^2.
-$$
-
-$$
-v_1^2 = 2g\left(\sen\theta - \mu_1 \cos\theta\right) L_1.
-$$
-
-$$
-v_1^2 = 2 \cdot 10 \left(0{,}5 - 0{,}06 \cdot 0{,}87\right) \cdot 2000 = 17912.
-$$
-
-$$
-\boxed{v_1 \approx 133{,}8\ \mathrm{m/s}}
-$$
-
----
-
-### c) Energia cinética no fim do declive
-
-$$
-E_{c1} = \frac{1}{2} M v_1^2.
-$$
-
-$$
-E_{c1} = \frac{1}{2} \cdot 8600 \cdot 17912 = 77\,021\,600\ \mathrm{J}.
-$$
-
-$$
-\boxed{E_{c1} \approx 7{,}70 \times 10^7\ \mathrm{J}}
-$$
-
----
-
-### d) Energia cinética no impacto com o amortecedor
-
-No trecho plano, o atrito é constante e oposto ao movimento:
-
-$$
-W_{at2} = \int_0^{L_2} (-\mu_2 M g) \, dx = -\mu_2 M g L_2.
-$$
-
-$$
-W_{at2} = -0{,}1 \cdot 8600 \cdot 10 \cdot 2000 = -1{,}72 \times 10^7\ \mathrm{J}.
-$$
-
-Pelo teorema trabalho–energia:
-
-$$
-E_{c2} = E_{c1} + W_{at2}.
-$$
-
-$$
-E_{c2} = 77\,021\,600 - 17\,200\,000 = 59\,821\,600\ \mathrm{J}.
-$$
-
-$$
-\boxed{E_{c2} \approx 5{,}98 \times 10^7\ \mathrm{J}}
-$$
-
----
-
-### e) Trabalho do atrito no trecho plano
-
-Já calculado no item anterior:
-
-$$
-\boxed{W_{at2} = -1{,}72 \times 10^7\ \mathrm{J}}
-$$
-
----
-
-### f) Impulso para lançar o vagão vazio até o topo
-
-No retorno, o vagão vazio sofre atrito em todo o trajeto. A energia mínima necessária no ponto final ($E_0$) é a soma dos trabalhos resistentes.
-
-**Trecho plano:**
-$$
-|W_{at,plano}^{(r)}| = \mu_r m_v g L_2 = 0{,}05 \cdot 600 \cdot 10 \cdot 2000 = 6{,}0 \times 10^5\ \mathrm{J}.
-$$
-
-**Declive (subida):**
-O peso realiza trabalho resistente e o atrito também:
-$$
-W_{peso}^{(r)} = -m_v g h = -600 \cdot 10 \cdot 1000 = -6{,}0 \times 10^6\ \mathrm{J}.
-$$
-$$
-|W_{at,declive}^{(r)}| = \mu_r m_v g \cos\theta L_1 = 0{,}05 \cdot 600 \cdot 10 \cdot 0{,}87 \cdot 2000 = 5{,}22 \times 10^5\ \mathrm{J}.
-$$
-
-Energia cinética inicial necessária:
-$$
-E_{0} = m_v g h + \mu_r m_v g L_2 + \mu_r m_v g \cos\theta L_1.
-$$
-$$
-E_{0} = 6{,}0 \times 10^6 + 6{,}0 \times 10^5 + 5{,}22 \times 10^5 = 7{,}122 \times 10^6\ \mathrm{J}.
-$$
-
-Velocidade inicial:
-$$
-v_0 = \sqrt{\frac{2E_{0}}{m_v}} = \sqrt{\frac{2 \cdot 7{,}122 \times 10^6}{600}} \approx 154{,}1\ \mathrm{m/s}.
-$$
-
-O impulso é a variação do momento linear:
-$$
-I = \Delta p = m_v v_0 = 600 \cdot 154{,}1 \approx 9{,}25 \times 10^4\ \mathrm{N\cdot s}.
-$$
-
-$$
-\boxed{I \approx 9{,}25 \times 10^4\ \mathrm{N\cdot s}}
-$$
-
----
-
-### g) Força média durante $0{,}6\ \mathrm{s}$
-
-$$
-F_m = \frac{I}{\Delta t} = \frac{9{,}25 \times 10^4}{0{,}6} \approx 1{,}54 \times 10^5\ \mathrm{N}.
-$$
-
-$$
-\boxed{F_m \approx 1{,}54 \times 10^5\ \mathrm{N} \approx 154\ \mathrm{kN}}
-$$
-
----
-
-### h) Energia cinética no início da subida no retorno
-
-A energia cinética ao iniciar a subida é a energia inicial menos o trabalho do atrito no trecho plano:
-
-$$
-E_{c3} = E_{0} - |W_{at,plano}^{(r)}| = 7{,}122 \times 10^6 - 6{,}0 \times 10^5 = 6{,}522 \times 10^6\ \mathrm{J}.
-$$
-
-$$
-\boxed{E_{c3} \approx 6{,}52 \times 10^6\ \mathrm{J}}
-$$
-
----
-
-## Resumo das respostas
-
-| Item | Resultado |
-|------|-----------|
-| a) | $h = 1000\ \mathrm{m}$ |
-| b) | $v_1 \approx 133{,}8\ \mathrm{m/s}$ |
-| c) | $E_{c1} \approx 7{,}70 \times 10^7\ \mathrm{J}$ |
-| d) | $E_{c2} \approx 5{,}98 \times 10^7\ \mathrm{J}$ |
-| e) | $W_{at2} = -1{,}72 \times 10^7\ \mathrm{J}$ |
-| f) | $I \approx 9{,}25 \times 10^4\ \mathrm{N\cdot s}$ |
-| g) | $F_m \approx 1{,}54 \times 10^5\ \mathrm{N}$ |
-| h) | $E_{c3} \approx 6{,}52 \times 10^6\ \mathrm{J}$ |
-
-  </div>
-</details>
