@@ -1,39 +1,39 @@
 <!-- start custom footer snippets -->
-<!-- ATIVAÇÃO DO MATHJAX PARA FÓRMULAS MATEMÁTICAS -->
-<script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<!-- CONFIGURAÇÃO E ATIVAÇÃO DO MATHJAX -->
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <style>
-  /* Remove o fundo colorido gigante do tema original */
   .page__footer {
     background-color: transparent !important;
     border-top: 1px solid #ddd; 
     position: relative;
-    z-index: 1; /* Coloca o rodapé numa camada mais baixa */
+    z-index: 1;
   }
-  
-  /* Coloca a barra lateral (seu perfil e links) numa camada superior, na frente do rodapé */
   .sidebar {
     z-index: 10;
   }
 </style>
 
 <div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; text-align: center; padding: 15px 0; font-size: 0.9em;">
-  
-  <!-- Instagram -->
   <div style="display: flex; align-items: center; gap: 10px;">
     <span style="font-weight: bold; color: #333;">Acompanhe:</span>
     <a href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer" style="color: #E1306C; text-decoration: none; font-weight: bold;">
       📸 @prof_tiago_leao
     </a>
   </div>
-
-  <!-- Pix QR Code -->
   <div style="display: flex; align-items: center; gap: 10px;">
     <span style="font-weight: bold; color: #333;">Apoie via Pix:</span>
     <div style="background-color: white; padding: 5px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">
       <img src="/images/pix-qr.png" alt="QR Code Pix" style="width: 70px; height: 70px; display: block;">
     </div>
   </div>
-
 </div>
 <!-- end custom footer snippets -->
