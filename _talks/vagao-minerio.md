@@ -17,7 +17,7 @@ date: 2026-12-08
 
 Um vagão de minério vazio possui massa $m_v = 600\ \mathrm{kg}$ e capacidade de carga $m_c = 8\ \mathrm{t}$ ($8000\ \mathrm{kg}$). Quando carregado, sua massa total é $M = 8600\ \mathrm{kg}$.
 
-O vagão carregado é abandonado do repouso no topo de um declive de ângulo $\theta = 30^\circ$ e percorre um trajeto total $D = 4\ \mathrm{km}$ até um amortecedor no ponto final. O percurso é dividido em duas partes:
+O vagão carregado é abandonado do repouso no topo de um declive com inclinação de \(30^\circ\) e percorre um trajeto total $D = 4\ \mathrm{km}$ até um amortecedor no ponto final. O percurso é dividido em duas partes:
 *   **Declive:** metade do percurso ($L_1 = 2000\ \mathrm{m}$), com coeficiente de atrito $\mu_1 = 0{,}06$.
 *   **Trecho plano:** a outra metade ($L_2 = 2000\ \mathrm{m}$), com coeficiente de atrito $\mu_2 = 0{,}10$.
 
@@ -41,15 +41,15 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
     <line x1="50" y1="185" x2="50" y2="300" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5,5" />
     <text x="25" y="245" font-size="16" font-style="italic" fill="#333">h</text>
 
-    <!-- Ângulo Theta -->
+    <!-- Ângulo de 30 Graus -->
     <path d="M 210 300 A 40 40 0 0 1 215.4 280" fill="none" stroke="#333" stroke-width="2" />
-    <text x="195" y="292" font-size="18" font-style="italic" fill="#333">θ</text>
+    <text x="200" y="290" font-size="14" font-weight="bold" fill="#333">30°</text>
 
     <!-- Labels de distância -->
-    <text x="125" y="225" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 125 225)">L₁</text>
-    <text x="380" y="285" font-size="16" font-style="italic" fill="#333">L₂</text>
+    <text x="160" y="250" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 160 250)">L₁</text>
+    <text x="380" y="275" font-size="16" font-style="italic" fill="#333">L₂</text>
 
-    <!-- Vagão de Minério (Virado 180 Graus e Rodas Alinhadas) -->
+    <!-- Vagão de Minério -->
     <g transform="translate(100, 213.75) rotate(30)">
       <!-- Rodas (tangentes à rampa) -->
       <circle cx="-18" cy="-6" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
@@ -58,7 +58,7 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
       <!-- Corpo do vagão -->
       <rect x="-28" y="-36" width="56" height="30" fill="#2c3e50" rx="4" stroke="#000" stroke-width="1"/>
       
-      <!-- Frente do vagão (laranja) indicando que está virado para cima -->
+      <!-- Frente do vagão (laranja) -->
       <rect x="-28" y="-36" width="12" height="15" fill="#e67e22" stroke="#000" stroke-width="1"/>
       
       <!-- Massa M -->
@@ -74,7 +74,7 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
       <!-- Prato do amortecedor -->
       <line x1="-10" y1="-15" x2="-10" y2="5" stroke="#333" stroke-width="4" stroke-linecap="round" />
       <!-- Label -->
-      <text x="10" y="-40" font-size="14" fill="#333" text-anchor="middle">Amortecedor</text>
+      <text x="30" y="-100" font-size="14" fill="#333" text-anchor="middle">Amortecedor</text>
     </g>
   </svg>
 </div>
