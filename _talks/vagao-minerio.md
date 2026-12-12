@@ -46,8 +46,8 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
     <text x="185" y="292" font-size="14" font-weight="bold" fill="#333">30°</text>
 
     <!-- Labels de distância (L1 na vertical) -->
-    <text x="155" y="250" font-size="16" font-style="italic" fill="#333">L₁</text>
-    <text x="390" y="285" font-size="16" font-style="italic" fill="#333">L₂</text>
+    <text x="155" y="290" font-size="16" font-style="italic" fill="#333">L₁</text>
+    <text x="390" y="295" font-size="16" font-style="italic" fill="#333">L₂</text>
 
     <!-- Vagão de Minério -->
     <g transform="translate(100, 213.75) rotate(30)">
