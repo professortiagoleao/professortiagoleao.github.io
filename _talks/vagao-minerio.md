@@ -41,12 +41,12 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
     <line x1="50" y1="185" x2="50" y2="300" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5,5" />
     <text x="25" y="245" font-size="16" font-style="italic" fill="#333">h</text>
 
-    <!-- Ângulo de 30 Graus -->
+    <!-- Ângulo de 30 Graus (texto puxado para a esquerda) -->
     <path d="M 210 300 A 40 40 0 0 1 215.4 280" fill="none" stroke="#333" stroke-width="2" />
-    <text x="200" y="290" font-size="14" font-weight="bold" fill="#333">30°</text>
+    <text x="185" y="292" font-size="14" font-weight="bold" fill="#333">30°</text>
 
-    <!-- Labels de distância -->
-    <text x="160" y="250" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 160 250)">L₁</text>
+    <!-- Labels de distância (L1 na vertical) -->
+    <text x="135" y="240" font-size="16" font-style="italic" fill="#333">L₁</text>
     <text x="380" y="275" font-size="16" font-style="italic" fill="#333">L₂</text>
 
     <!-- Vagão de Minério -->
@@ -61,8 +61,8 @@ Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\co
       <!-- Frente do vagão (laranja) -->
       <rect x="-28" y="-36" width="12" height="15" fill="#e67e22" stroke="#000" stroke-width="1"/>
       
-      <!-- Massa M -->
-      <text x="0" y="-46" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">M</text>
+      <!-- Label "Vagão" substituindo M -->
+      <text x="0" y="-46" font-size="14" font-weight="bold" fill="#2c3e50" text-anchor="middle">Vagão</text>
     </g>
 
     <!-- Amortecedor -->
