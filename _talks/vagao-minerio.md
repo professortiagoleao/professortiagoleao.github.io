@@ -23,60 +23,54 @@ O vagão carregado é abandonado do repouso no topo de um declive de ângulo $\t
 
 No ponto final, o vagão carregado é parado pelo amortecedor e a carga é liberada. Um mecanismo acoplado aplica um impulso em um vagão vazio (massa $m_v$) durante $\Delta t = 0{,}6\ \mathrm{s}$ para lançá-lo de volta ao topo. Na subida, o vagão vazio sofre atrito em todo o trajeto com coeficiente $\mu_r = 0{,}05$.
 
-Considere $g = 10\ \mathrm{m/s^2}$, $\sen 30^\circ = 0{,}5$ e $\cos 30^\circ = 0{,}87$.
+Considere $g = 10\ \mathrm{m/s^2}$, $\operatorname{sen} 30^\circ = 0{,}5$ e $\cos 30^\circ = 0{,}87$.
 
 ### Diagrama do Problema
 
 <div style="text-align: center; margin: 30px 0;">
-  <svg viewBox="0 0 600 320" width="100%" style="max-width: 550px; background-color: #fafafa; border-radius: 10px; border: 1px solid #ddd; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+  <svg viewBox="0 0 600 350" width="100%" style="max-width: 550px; background-color: #fafafa; border-radius: 10px; border: 1px solid #ddd; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
     
     <!-- Chão horizontal -->
-    <line x1="20" y1="280" x2="580" y2="280" stroke="#333" stroke-width="3" />
-    
-    <!-- Rampa (Declive) perfeitamente desenhada -->
-    <polygon points="50,164 250,280 50,280" fill="#e8f5e9" stroke="#333" stroke-width="2" />
-    
+    <line x1="20" y1="300" x2="580" y2="300" stroke="#333" stroke-width="3" />
+
+    <!-- Rampa (Declive) -->
+    <polygon points="50,185 250,300 50,300" fill="#e8f5e9" stroke="#333" stroke-width="2" />
+    <line x1="50" y1="185" x2="250" y2="300" stroke="#333" stroke-width="2" />
+
     <!-- Linha de altura tracejada -->
-    <line x1="50" y1="164" x2="50" y2="280" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5,5" />
-    
-    <!-- Símbolo de ângulo reto na altura -->
-    <polyline points="50,270 60,270 60,280" fill="none" stroke="#7f8c8d" stroke-width="1" />
+    <line x1="50" y1="185" x2="50" y2="300" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="5,5" />
+    <text x="25" y="245" font-size="16" font-style="italic" fill="#333">h</text>
 
     <!-- Ângulo Theta -->
-    <path d="M 90 280 A 40 40 0 0 0 84.6 260" fill="none" stroke="#333" stroke-width="2" />
-    <text x="100" y="265" font-size="18" font-style="italic" fill="#333">θ</text>
-    
-    <!-- Labels de distância e altura -->
-    <text x="30" y="225" font-size="16" font-style="italic" fill="#333">h</text>
-    <text x="115" y="195" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 115 195)">L₁</text>
-    <text x="380" y="265" font-size="16" font-style="italic" fill="#333">L₂</text>
-    
-    <!-- Vagão de Minério (Bloco com rodas, alinhado à rampa) -->
-    <g transform="translate(90, 187) rotate(-30)">
+    <path d="M 210 300 A 40 40 0 0 1 215.4 280" fill="none" stroke="#333" stroke-width="2" />
+    <text x="195" y="292" font-size="18" font-style="italic" fill="#333">θ</text>
+
+    <!-- Labels de distância -->
+    <text x="125" y="225" font-size="16" font-style="italic" fill="#333" transform="rotate(-30 125 225)">L₁</text>
+    <text x="380" y="285" font-size="16" font-style="italic" fill="#333">L₂</text>
+
+    <!-- Vagão de Minério (Perfeitamente alinhado à rampa) -->
+    <g transform="translate(100, 213.75) rotate(-30)">
       <!-- Corpo do vagão -->
-      <path d="M -22 -12 L 22 -12 L 16 14 L -16 14 Z" fill="#2c3e50" stroke="#000" stroke-width="1.5" />
+      <rect x="-25" y="-30" width="50" height="30" fill="#2c3e50" rx="4" stroke="#000" stroke-width="1"/>
       <!-- Rodas -->
-      <circle cx="-10" cy="16" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
-      <circle cx="10" cy="16" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
-      <!-- Eixos -->
-      <line x1="-10" y1="10" x2="-10" y2="16" stroke="#000" stroke-width="2"/>
-      <line x1="10" y1="10" x2="10" y2="16" stroke="#000" stroke-width="2"/>
+      <circle cx="-15" cy="0" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
+      <circle cx="15" cy="0" r="6" fill="#e74c3c" stroke="#000" stroke-width="1"/>
       <!-- Massa M -->
-      <text x="0" y="-20" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">M</text>
-    </g>
-    
-    <!-- Amortecedor (Parede e Mola) -->
-    <g transform="translate(510, 280)">
-      <!-- Parede fixa -->
-      <rect x="30" y="-80" width="20" height="80" fill="#7f8c8d" stroke="#333" stroke-width="1"/>
-      <!-- Mola -->
-      <path d="M 0 0 L 5 -10 L 10 0 L 15 -10 L 20 0 L 25 -10 L 30 -5" fill="none" stroke="#333" stroke-width="2" />
-      <!-- Prato do amortecedor -->
-      <line x1="-5" y1="-15" x2="-5" y2="5" stroke="#333" stroke-width="4" stroke-linecap="round"/>
-      <!-- Label -->
-      <text x="15" y="-30" font-size="12" fill="#333" text-anchor="middle">Amortecedor</text>
+      <text x="0" y="-40" font-size="16" font-weight="bold" fill="#2c3e50" text-anchor="middle">M</text>
     </g>
 
+    <!-- Amortecedor -->
+    <g transform="translate(520, 300)">
+      <!-- Parede fixa -->
+      <rect x="30" y="-90" width="15" height="90" fill="#7f8c8d" stroke="#333" stroke-width="1" />
+      <!-- Mola -->
+      <path d="M -10 0 L -5 -12 L 0 0 L 5 -12 L 10 0 L 15 -12 L 20 0 L 25 -12 L 30 0" fill="none" stroke="#333" stroke-width="2" />
+      <!-- Prato do amortecedor -->
+      <line x1="-10" y1="-15" x2="-10" y2="5" stroke="#333" stroke-width="4" stroke-linecap="round" />
+      <!-- Label -->
+      <text x="10" y="-40" font-size="14" fill="#333" text-anchor="middle">Amortecedor</text>
+    </g>
   </svg>
 </div>
 
@@ -104,7 +98,7 @@ L_1 &= 2000\ \mathrm{m} && \text{(extensão do declive)} \\
 L_2 &= 2000\ \mathrm{m} && \text{(extensão do trecho plano)} \\
 \theta &= 30^\circ \\
 \mu_1 &= 0{,}06,\quad \mu_2 = 0{,}10,\quad \mu_r = 0{,}05 \\
-g &= 10\ \mathrm{m/s^2},\quad \sen 30^\circ = 0{,}5,\quad \cos 30^\circ = 0{,}87
+g &= 10\ \mathrm{m/s^2},\quad \operatorname{sen} 30^\circ = 0{,}5,\quad \cos 30^\circ = 0{,}87
 \end{aligned}
 $$
 
@@ -130,7 +124,7 @@ Como as forças são constantes em cada trecho, as integrais se reduzem a produt
 Parametrizando o declive por $s \in [0, L_1]$, a altura é a integral da componente vertical:
 
 $$
-h = \int_0^{L_1} \sen\theta \, ds = \sen\theta \int_0^{L_1} ds = L_1 \sen\theta.
+h = \int_0^{L_1} \operatorname{sen}\theta \, ds = \operatorname{sen}\theta \int_0^{L_1} ds = L_1 \operatorname{sen}\theta.
 $$
 
 $$
@@ -148,7 +142,7 @@ $$
 No declive, a força resultante ao longo de $s$ é constante:
 
 $$
-F_R = M g \sen\theta - \mu_1 M g \cos\theta.
+F_R = M g \operatorname{sen}\theta - \mu_1 M g \cos\theta.
 $$
 
 Pelo teorema trabalho–energia cinética:
@@ -158,7 +152,7 @@ W_R = \int_0^{L_1} F_R \, ds = F_R \, L_1 = \frac{1}{2} M v_1^2.
 $$
 
 $$
-v_1^2 = 2g\left(\sen\theta - \mu_1 \cos\theta\right) L_1.
+v_1^2 = 2g\left(\operatorname{sen}\theta - \mu_1 \cos\theta\right) L_1.
 $$
 
 $$
