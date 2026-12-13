@@ -25,6 +25,9 @@ main:
     
   - title: "Textos"
     url: /cv/
+
+  - title: "Leituras Clássicas"
+    url: /leituras/
     
   - title: "Para Professores"
     url: /markdown/
