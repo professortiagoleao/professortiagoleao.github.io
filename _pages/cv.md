@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Textos e Reflexões"
-permalink: /textos/
+permalink: /cv/
 author_profile: true
 ---
 
