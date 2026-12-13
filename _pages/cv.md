@@ -18,7 +18,7 @@ Aqui compartilho ensaios, reflexões e artigos de opinião sobre a Educação Ci
   </p>
 
   <div style="margin-top: 20px;">
-    <a href="/textos/a-vacina-contra-a-ignorancia/" style="display: inline-block; padding: 10px 20px; background-color: #00e5c3; color: #000; text-decoration: none; border-radius: 5px; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+    <a href="/cv/a-vacina-contra-a-ignorancia/" style="display: inline-block; padding: 10px 20px; background-color: #00e5c3; color: #000; text-decoration: none; border-radius: 5px; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
       Ler o texto completo →
     </a>
   </div>
