@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "A Vacina Contra a Ignorância: Por que a Ciência Precisa ser Pública"
-permalink: /textos/a-vacina-contra-a-ignorancia/
+permalink: /cv/a-vacina-contra-a-ignorancia/
 author_profile: true
 ---
 
