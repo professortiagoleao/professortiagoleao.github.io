@@ -19,8 +19,6 @@ Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Po
 
 Escolha por onde começar a navegar:
 
-Escolha por onde começar a navegar:
-
 *   <i class="fas fa-file-signature" style="color: #00e5c3;"></i> **[Publicações](/publications/):** Explore meus artigos científicos, ensaios teóricos e minha dissertação de mestrado, com links diretos para acesso aos textos completos.
 *   <i class="fas fa-tasks" style="color: #00e5c3;"></i> **[Questões](/questoes/):** Banco de questões de Física e Matemática, organizadas do nível básico ao avançado, para apoiar seus estudos e avaliações.
 *   <i class="fas fa-atom" style="color: #00e5c3;"></i> **[Física](/fisica/):** Acesse materiais, resumos e conteúdos didáticos de Física, desde os fundamentos até os tópicos mais avançados.
