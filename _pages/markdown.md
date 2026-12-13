@@ -92,3 +92,41 @@ Reuni aqui uma curadoria de **33 simuladores e ferramentas interativas gratuitas
 *   **[3o4cosas](http://www.3o4cosas.com/)**  
     Plataforma com simulações em JavaScript para ensinar Astronomia, Astrofísica e Cosmologia, com foco no movimento celeste e modelos planetários.
 
+---
+
+## Laboratórios Remotos
+
+Diferente dos simuladores, os **laboratórios remotos** permitem que você controle **experimentos físicos reais** por meio da internet. O equipamento está em um laboratório de verdade (em uma universidade), mas você o opera à distância pelo navegador. É uma ponte entre o virtual e o concreto, ideal para atividades práticas quando o laboratório presencial não está disponível.
+
+*   **[Laboratório Remoto de Ciências (UNIFEI)](https://labremoto.unifei.edu.br/src/welcome.php)**  
+    Plataforma brasileira mantida pela Universidade Federal de Itajubá. Oferece uma coleção de experimentos reais de Física e Ciências que podem ser controlados remotamente. O acervo inclui experimentos como **Ondas Estacionárias**, **Plano Inclinado** e **Energia Solar**, com interface acessível e suporte para atividades didáticas.[reference:0][reference:1]
+
+*   **[RELLE – Remote Labs Learning Environment (UFSC)](http://relle.ufsc.br/)**  
+    Ambiente de experimentação remota desenvolvido pelo **RexLab** (Laboratório de Experimentação Remota) da Universidade Federal de Santa Catarina. O RELLE gerencia um conjunto de experimentos reais nas áreas de **Física, Química, Biologia e Robótica**, com integração ao Moodle e foco na educação básica e superior. Está disponível gratuitamente e já recebeu prêmios internacionais.[reference:2][reference:3]
+
+*   **[LabsLand](https://labs.land/relle/)**  
+    Plataforma internacional que hospeda laboratórios remotos de diversas instituições, incluindo o **RELLE (UFSC)**. A partir dela, é possível acessar experimentos remotos de **Física, Eletrônica, Robótica e Química**, com opções de acesso gratuito e planos institucionais. É uma porta de entrada para vários laboratórios ao redor do mundo.[reference:4]
+
+*   **[e-Lab (Tecnológico de Monterrey)](https://www.ea2.unicamp.br/ensino-digital-3/laboratorios-remotos/)**  
+    Iniciativa do **Instituto Tecnológico e de Estudos Superiores de Monterrey (México)**, que disponibiliza experimentos remotos focados em **Engenharia Elétrica**, como circuitos, instrumentação, máquinas elétricas e robótica. O acesso é gratuito e a plataforma é referência na América Latina.[reference:5]
+
+*   **[VISIR+ (PUC-Rio / UFSC)](https://www.ea2.unicamp.br/ensino-digital-3/laboratorios-remotos/)**  
+    O **VISIR** (Virtual Instrument Systems in Reality) é um laboratório remoto para montagem e medição de **circuitos elétricos e eletrônicos**. O projeto foi trazido para o Brasil por meio de uma parceria entre a **PUC-Rio** e a **UFSC**, permitindo que estudantes realizem práticas reais de eletrônica de forma remota.[reference:6]
+
+*   **[Laboratório Virtual de Física (UFC)](https://www.laboratoriovirtual.fisica.ufc.br)**  
+    Desenvolvido pela Universidade Federal do Ceará, oferece um conjunto de experimentos virtuais de Física que podem ser acessados pelo navegador. É uma alternativa para práticas introdutórias, com resultados imediatos e acesso gratuito.[reference:7]
+
+*   **[Laboratório Didático (IFUSP)](https://portal.if.usp.br/labdid/pt-br/)**  
+    O Instituto de Física da USP disponibiliza um portal com experimentos didáticos e recursos de apoio ao ensino de Física. Embora nem todos sejam remotos, a plataforma reúne materiais e atividades que podem complementar as práticas de laboratório.[reference:8]
+
+---
+
+## Curiosidades
+
+Ferramentas para despertar a curiosidade científica a partir de dados do mundo real, perfeitas para iniciar uma aula, contextualizar um conteúdo ou fomentar uma discussão.
+
+*   **[Painel Global](https://www.painelglobal.com.br/)**  
+    Um painel brasileiro que monitora a Terra em tempo real, com dados atualizados sobre extremos climáticos, condições meteorológicas e eventos naturais ao redor do mundo. Ideal para conectar conceitos de Física e Geografia com situações reais e dinâmicas.
+
+*   **[Worldometers](https://www.worldometers.info/)**  
+    Site de referência que exibe contadores e estatísticas em tempo real sobre os mais diversos temas: população mundial, nascimentos, mortes, energia, saúde, alimentação, economia e meio ambiente. Uma ferramenta poderosa para trabalhar proporções, escalas e a interconexão entre ciência, tecnologia e sociedade.
