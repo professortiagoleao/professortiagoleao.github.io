@@ -36,3 +36,68 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* ============================================================
+   PALETA ACADÊMICA PERSONALIZADA — "Azul Grafite & Dourado"
+   Sobrescreve as variáveis CSS do tema (modo claro).
+   ============================================================ */
+
+:root {
+  /* --- Superfícies --- */
+  --global-bg-color: #F7F8FA;              /* fundo geral: cinza-papel */
+  --global-footer-bg-color: #F1F3F5;      /* rodapé: cinza muito claro */
+  --global-code-background-color: #F1F3F5;
+
+  /* --- Texto --- */
+  --global-text-color: #2C3E50;           /* grafite escuro */
+  --global-text-color-light: #5D6D7E;
+  --global-muted-text-color: #7F8C8D;
+  --global-code-text-color: #2C3E50;
+
+  /* --- Cor base / destaque principal --- */
+  --global-base-color: #1F3A5F;           /* azul acadêmico profundo */
+
+  /* --- Links --- */
+  --global-link-color: #2A6F97;           /* azul-petróleo */
+  --global-link-color-hover: #1F3A5F;
+  --global-link-color-visited: #4A6FA5;
+
+  /* --- Menu superior --- */
+  --global-masthead-link-color: #1F3A5F;
+  --global-masthead-link-color-hover: #C9A227;  /* dourado suave no hover */
+  --global-navicon-link-color-hover: #C9A227;
+
+  /* --- Bordas e separadores --- */
+  --global-border-color: #E2E6EA;
+  --global-dark-border-color: #CBD2D9;
+
+  /* --- Estados / botões --- */
+  --global-primary-color: #1F3A5F;
+  --global-success-color: #2A9D8F;
+  --global-warning-color: #C9A227;
+  --global-danger-color: #C0392B;
+  --global-info-color: #3B7DD8;
+}
+
+/* --- Ajustes finos de leitura e tipografia --- */
+
+body {
+  line-height: 1.8;
+}
+
+.page__content p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* --- Botões inline com a cor antiga (#00e5c3) passam a azul elegante --- */
+a[style*="background-color: #00e5c3"] {
+  background-color: #3B7DD8 !important;
+  color: #FFFFFF !important;
+}
+
+/* --- Cartões com borda #ddd (abas Textos/Leituras/Para Professores) --- */
+div[style*="border: 1px solid #ddd"] {
+  background-color: #FFFFFF !important;
+  border-color: #E2E6EA !important;
+}
