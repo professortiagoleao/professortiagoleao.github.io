@@ -19,13 +19,12 @@ Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Po
 
 Escolha por onde começar a navegar:
 
-*   <i class="fas fa-file-signature" style="color: #00e5c3;"></i> **[Publicações](/publications/):** Explore meus artigos científicos, ensaios teóricos e minha dissertação de mestrado, com links diretos para acesso aos textos completos.
-*   <i class="fas fa-tasks" style="color: #00e5c3;"></i> **[Questões](/questoes/):** Banco de questões de Física e Matemática, organizadas do nível básico ao avançado, para apoiar seus estudos e avaliações.
-*   <i class="fas fa-atom" style="color: #00e5c3;"></i> **[Física](/fisica/):** Acesse materiais, resumos e conteúdos didáticos de Física, desde os fundamentos até os tópicos mais avançados.
-*   <i class="fas fa-square-root-alt" style="color: #00e5c3;"></i> **[Matemática](/matematica/):** Materiais de estudo e conteúdos de Matemática, abrangendo desde a base fundamental até tópicos avançados.
-*   <i class="fas fa-scroll" style="color: #00e5c3;"></i> **[Resumos](/resumos/):** Resumos estratégicos e objetivos de blocos de conteúdos essenciais para concursos, ENEM, olimpíadas e vestibulares.
-*   <i class="fas fa-pen-nib" style="color: #00e5c3;"></i> **[Textos](/textos/):** Ensaios e reflexões sobre as articulações entre Ciência, Tecnologia, Sociedade e Meio Ambiente (CTSA).
-*   <i class="fas fa-chalkboard-teacher" style="color: #00e5c3;"></i> **[Para Professores](/para-professores/):** Materiais de apoio, ferramentas e recursos didáticos focados no desenvolvimento da prática docente e na formação de professores.
+*   <i class="fas fa-microscope" style="color: #C9A227;"></i> **[Pesquisa e Produção Científica](/pesquisa/):** Conheça minha agenda de pesquisa no PPGEC/UNIFEI, as linhas de investigação, os achados e toda a produção científica (tese em andamento, dissertação de mestrado e artigos em revistas).
+*   <i class="fas fa-tasks" style="color: #C9A227;"></i> **[Questões](/questoes/):** Exercícios de Física e Matemática, do nível básico ao avançado, com resolução detalhada e diagramas.
+*   <i class="fas fa-scroll" style="color: #C9A227;"></i> **[Resumos](/resumos/):** Resumos estratégicos e objetivos de blocos de conteúdos essenciais para concursos, ENEM, olimpíadas e vestibulares.
+*   <i class="fas fa-pen-nib" style="color: #C9A227;"></i> **[Textos](/cv/):** Ensaios e reflexões sobre Ciência, Tecnologia, Sociedade e Meio Ambiente (CTSA), educação científica e formação docente.
+*   <i class="fas fa-book-open" style="color: #C9A227;"></i> **[Leituras Clássicas](/leituras/):** Uma curadoria de livros fundamentais para professores e cientistas, com capas e resenhas que motivam a leitura.
+*   <i class="fas fa-chalkboard-teacher" style="color: #C9A227;"></i> **[Para Professores](/markdown/):** Materiais de apoio e curadoria de 33 simuladores computacionais, laboratórios remotos e ferramentas de curiosidades científicas para a prática docente.
 
 ## Áreas de Interesse e Pesquisa
 
