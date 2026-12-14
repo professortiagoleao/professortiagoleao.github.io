@@ -8,20 +8,23 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "Pesquisa"
+    url: /pesquisa/
+
   - title: "Publicações"
     url: /publications/
 
   - title: "Questões"
-    url: /talks/    
+    url: /questoes/    
 
   - title: "Física"
-    url: /teaching/    
+    url: /fisica/    
     
   - title: "Matemática"
-    url: /portfolio/
+    url: /matematica/
         
   - title: "Resumos"
-    url: /year-archive/
+    url: /resumos/
     
   - title: "Textos"
     url: /cv/
