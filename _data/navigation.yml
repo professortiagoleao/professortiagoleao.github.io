@@ -11,9 +11,7 @@ main:
   - title: "Pesquisa"
     url: /pesquisa/
 
-  - title: "Publicações"
-    url: /publications/
-
+  
   - title: "Questões"
     url: /questoes/    
 
