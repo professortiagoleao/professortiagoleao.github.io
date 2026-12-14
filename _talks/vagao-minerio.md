@@ -1,7 +1,11 @@
 ---
 title: "Vagão de minério em plano inclinado"
+collection: talks
 layout: single
-permalink: /talks/vagao-minerio-plano-inclinado/
+type: "Exercício de Física"
+venue: "Mecânica Clássica"
+excerpt: "Um vagão de minério carregado desce um declive de 30° e percorre um trecho plano até um amortecedor. Determine a altura, velocidades, energias, trabalho do atrito e o impulso de retorno."
+permalink: /questoes/vagao-minerio-plano-inclinado/
 author_profile: true
 date: 2026-12-08
 ---
