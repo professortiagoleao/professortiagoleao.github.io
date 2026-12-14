@@ -13,35 +13,55 @@
 <style>
   .page__footer {
     background-color: transparent !important;
-    border-top: 1px solid #ddd; 
+    border-top: 1px solid #E2E6EA;
     position: relative;
     z-index: 1;
+    padding-top: 1.4em;
   }
-  
+
   .sidebar {
     z-index: 10;
   }
-  
-  /* NOVO: Justifica o texto dos artigos e páginas */
-  .page__content p {
-    text-align: justify;
-    hyphens: auto; 
+
+  /* Rótulos do rodapé na paleta azul-grafite */
+  .footer-custom-label {
+    font-weight: bold;
+    color: #2C3E50;
+    letter-spacing: 0.2px;
+  }
+
+  /* Link do Instagram com destaque dourado */
+  .footer-custom-instagram {
+    color: #C9A227;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+  }
+
+  .footer-custom-instagram:hover {
+    color: #1F3A5F;
   }
 </style>
 
+<!-- TRAÇO DOURADO DECORATIVO -->
+<div style="width: 60px; height: 3px; background-color: #C9A227; border-radius: 2px; margin: 0 auto 14px auto;"></div>
+
 <!-- CONTAINER PRINCIPAL (INSTAGRAM E PIX) -->
-<div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; text-align: center; padding: 15px 0; font-size: 0.9em;">
+<div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 24px; flex-wrap: wrap; text-align: center; padding: 10px 0 15px 0; font-size: 0.9em;">
+
   <div style="display: flex; align-items: center; gap: 10px;">
-    <span style="font-weight: bold; color: #333;">Acompanhe:</span>
-    <a href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer" style="color: #E1306C; text-decoration: none; font-weight: bold;">
+    <span class="footer-custom-label">Acompanhe:</span>
+    <a class="footer-custom-instagram" href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer">
       📸 @prof_tiago_leao
     </a>
   </div>
+
   <div style="display: flex; align-items: center; gap: 10px;">
-    <span style="font-weight: bold; color: #333;">Apoie via Pix:</span>
-    <div style="background-color: white; padding: 5px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.2);">
-      <img src="/images/pix-qr.png" alt="QR Code Pix" style="width: 70px; height: 70px; display: block;">
+    <span class="footer-custom-label">Apoie via Pix:</span>
+    <div style="background-color: #FFFFFF; padding: 5px; border-radius: 6px; border: 1px solid #E2E6EA; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+      <img src="/images/pix-qr.png" alt="QR Code para apoio via Pix" style="width: 70px; height: 70px; display: block;">
     </div>
   </div>
+
 </div>
 <!-- end custom footer snippets -->
