@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Pesquisa Acadêmica"
+title: "Pesquisa e Produção Científica"
 permalink: /pesquisa/
 author_profile: true
 ---
@@ -96,4 +96,36 @@ Meus estudos são norteados pelas seguintes perguntas centrais:
 
 Com ingresso previsto para **março de 2027** no Doutorado em Educação em Ciências da **UNIFEI**, pretendo aprofundar as investigações sobre a **formação inicial de professores de Física** e os **conhecimentos especializados para a docência**, consolidando um referencial que una o PCK, a prática reflexiva e os desafios contemporâneos da educação científica.
 
-*Para conhecer os produtos dessa trajetória, acesse a aba **[Publicações](/publications/)** ou entre em contato para parcerias e diálogos acadêmicos.*
+---
+
+<a id="publicacoes"></a>
+
+## Produção Científica
+
+Abaixo estão listados os produtos científicos resultantes desta trajetória de pesquisa, organizados por categoria (Tese de Doutorado em andamento, Dissertação de Mestrado e Artigos em Revistas).
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap" style="margin-bottom: 20px;">Você também pode acompanhar minha produção no <a href="{{site.author.googlescholar}}" target="_blank">perfil do Google Acadêmico / Lattes</a>.</div>
+{% endif %}
+
+{% include base_path %}
+
+{% if site.publication_category %}
+  {% for category in site.publication_category  %}
+    {% assign title_shown = false %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% unless title_shown %}
+        <h3 style="margin-top: 30px;">{{ category[1].title }}</h3><hr />
+        {% assign title_shown = true %}
+      {% endunless %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
