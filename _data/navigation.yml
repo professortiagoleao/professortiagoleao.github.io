@@ -11,16 +11,9 @@ main:
   - title: "Pesquisa"
     url: /pesquisa/
 
-  
   - title: "Questões"
     url: /questoes/    
 
-  - title: "Física"
-    url: /fisica/    
-    
-  - title: "Matemática"
-    url: /matematica/
-        
   - title: "Resumos"
     url: /resumos/
     
