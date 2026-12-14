@@ -1,16 +1,33 @@
 ---
 layout: archive
 title: "Questões para Resolução"
-permalink: /talks/
+permalink: /questoes/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
+<p>Aqui disponibilizo exercícios e questões de Física e Matemática, do nível básico ao avançado, com resolução detalhada.</p>
 
 {% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+  {% if post.title %}
+  <div style="border: 1px solid #ddd; border-radius: 10px; padding: 20px; margin-top: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); background-color: #fafafa;">
+    <h2 style="margin-top: 0; font-size: 1.3em;">
+      <a href="{{ post.url | relative_url }}" style="text-decoration: none; color: #333;">{{ post.title }}</a>
+    </h2>
+    <p style="font-size: 0.85em; color: #666; margin-bottom: 10px;">
+      {% if post.type %}<strong>{{ post.type }}</strong>{% endif %}
+      {% if post.venue %} &bull; {{ post.venue }}{% endif %}
+      {% if post.date %} &bull; {{ post.date | date: "%d/%m/%Y" }}{% endif %}
+    </p>
+    {% if post.excerpt %}
+    <p style="font-size: 0.95em; color: #555; text-align: justify; line-height: 1.5;">
+      {{ post.excerpt | strip_html }}
+    </p>
+    {% endif %}
+    <div style="margin-top: 15px;">
+      <a href="{{ post.url | relative_url }}" style="display: inline-block; padding: 8px 16px; background-color: #00e5c3; color: #000; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 0.9em;">
+        Ver questão e resolução &rarr;
+      </a>
+    </div>
+  </div>
+  {% endif %}
 {% endfor %}
