@@ -11,9 +11,9 @@ redirect_from:
 
 ## Sobre mim
 
-Sou professor e pesquisador na área de Educação em Ciências e Matemática. Possuo Licenciatura em Física (UNIFEI) e em Matemática (UNINTER), Mestrado em Educação em Ciências (UNIFEI), além de Especializações em Tutoria em Educação a Distância (UFMS) e em Educação em Ciências e Matemática (IFSP).
+Sou professor e pesquisador na área de Educação em Ciências e Matemática. Possuo Licenciatura em Física (UNIFEI) e em Matemática (UNINTER), Mestrado em Educação em Ciências (UNIFEI), além de Especializações em Tutoria em Educação a Distância (UFMS), atualemnte estou realizando uma pós graduação em Educação em Ciências e Matemática (IFSP). Em março de 2027, iniciarei meu doutorado em Educação em Ciências na Universidade Federal de Itajubá.
 
-Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Pouso Alegre (nas licenciaturas em Matemática e Química) e como professor da Educação Básica na Secretaria de Estado de Educação de Minas Gerais (SEEMG). Na UNIFEI, exerço a função de mediador a distância na pós-graduação *Ciência é 10* (C10), tendo atuado também na graduação em Física (licenciatura EaD) e no curso de especialização MADEB.
+Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Pouso Alegre (nas licenciaturas em Matemática e Química) e como professor da Educação Básica na Secretaria de Estado de Educação de Minas Gerais (SEEMG). Na UNIFEI, exerço a função de mediador a distância na pós-graduação *Ciência é 10* (C10), tendo atuado também na graduação em Física (licenciatura EaD) e no curso de especialização Metodologias Ativas para Docência na Eduação Básica - MADEB.
 
 ## Explorando o site
 
@@ -24,12 +24,12 @@ Escolha por onde começar a navegar:
 *   <i class="fas fa-scroll" style="color: #C9A227;"></i> **[Resumos](/resumos/):** Resumos estratégicos e objetivos de blocos de conteúdos essenciais para concursos, ENEM, olimpíadas e vestibulares.
 *   <i class="fas fa-pen-nib" style="color: #C9A227;"></i> **[Textos](/cv/):** Ensaios e reflexões sobre Ciência, Tecnologia, Sociedade e Meio Ambiente (CTSA), educação científica e formação docente.
 *   <i class="fas fa-book-open" style="color: #C9A227;"></i> **[Leituras Clássicas](/leituras/):** Uma curadoria de livros fundamentais para professores e cientistas, com capas e resenhas que motivam a leitura.
-*   <i class="fas fa-chalkboard-teacher" style="color: #C9A227;"></i> **[Para Professores](/markdown/):** Materiais de apoio e curadoria de 33 simuladores computacionais, laboratórios remotos e ferramentas de curiosidades científicas para a prática docente.
+*   <i class="fas fa-chalkboard-teacher" style="color: #C9A227;"></i> **[Para Professores](/markdown/):** Materiais de apoio e curadoria de simuladores computacionais, laboratórios remotos e ferramentas de curiosidades científicas para a prática docente.
 
 ## Áreas de Interesse e Pesquisa
 
-Minha trajetória é marcada pela experiência na docência superior e básica, atuando fortemente com Educação a Distância, metodologias ativas e produção de materiais didáticos. 
+Minha trajetória é marcada pela experiência na docência superior e básica, atuando constantemente na Educação a Distância.
 
-Atualmente, desenvolvo pesquisas focadas na **formação inicial de professores de Física** e nos **conhecimentos especializados para a docência** (PCK). Estou com ingresso previsto no Doutorado em Educação em Ciências (UNIFEI) para março de 2027, onde pretendo aprofundar essas investigações.
+Atualmente, desenvolvo pesquisas focadas na **Epistemologia da profissão docente**, **formação inicial de professores de Física** e nos **conhecimentos especializados para a docência** (PCK). 
 
 Sinta-se à vontade para explorar o site e, caso queira trocar ideias ou tenha dúvidas, entre em contato!
