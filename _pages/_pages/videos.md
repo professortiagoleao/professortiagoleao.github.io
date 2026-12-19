@@ -13,34 +13,19 @@ Aqui você encontra os vídeos do canal **Prof. Tiago Leão**, com conteúdos so
 
 ## Últimos vídeos
 
-<style>
-.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0; }
-.video-card { position: relative; display: block; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,.12); transition: transform .2s ease; text-decoration: none; }
-.video-card:hover { transform: translateY(-4px); }
-.video-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
-.video-card .play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 48px; color: #fff; background: rgba(0,0,0,.25); opacity: 0; transition: opacity .2s ease; }
-.video-card:hover .play { opacity: 1; }
-.video-card .title { padding: 12px 15px; background: #fff; color: #333; font-weight: 600; font-size: 0.95em; }
-</style>
-
-<div class="video-grid">
-  <a class="video-card" href="https://www.youtube.com/watch?v=ID_VIDEO_1" target="_blank" rel="noopener">
-    <img src="https://img.youtube.com/vi/ID_VIDEO_1/maxresdefault.jpg" alt="Vídeo 1">
-    <span class="play">▶</span>
-    <div class="title">Título do vídeo 1</div>
-  </a>
-
-  <a class="video-card" href="https://www.youtube.com/watch?v=ID_VIDEO_2" target="_blank" rel="noopener">
-    <img src="https://img.youtube.com/vi/ID_VIDEO_2/maxresdefault.jpg" alt="Vídeo 2">
-    <span class="play">▶</span>
-    <div class="title">Título do vídeo 2</div>
-  </a>
-
-  <a class="video-card" href="https://www.youtube.com/watch?v=ID_VIDEO_3" target="_blank" rel="noopener">
-    <img src="https://img.youtube.com/vi/ID_VIDEO_3/maxresdefault.jpg" alt="Vídeo 3">
-    <span class="play">▶</span>
-    <div class="title">Título do vídeo 3</div>
-  </a>
+<div style="display: flex; justify-content: center; margin: 25px 0;">
+  <div style="max-width: 360px; width: 100%;">
+    <div style="position: relative; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+      <iframe
+        src="https://www.youtube.com/embed/6MAamDMRivI"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        title="Prof. Tiago Leão — YouTube Shorts"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
 </div>
 
 <div style="text-align: center; margin: 35px 0;">
