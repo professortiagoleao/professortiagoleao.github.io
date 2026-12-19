@@ -15,11 +15,22 @@ Sou professor e pesquisador na área de Educação em Ciências e Matemática. P
 
 Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Pouso Alegre (nas licenciaturas em Matemática e Química) e como professor da Educação Básica na Secretaria de Estado de Educação de Minas Gerais (SEEMG). Na UNIFEI, exerço a função de mediador a distância na pós-graduação *Ciência é 10* (C10), tendo atuado também na graduação em Física (licenciatura EaD) e no curso de especialização Metodologias Ativas para Docência na Eduação Básica - MADEB.
 
+<div style="text-align: center; margin: 30px 0 40px 0;">
+  <a href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.15); font-size: 1.05em;">
+    <i class="fab fa-instagram" style="font-size: 1.4em;"></i>
+    Siga no Instagram @prof_tiago_leao
+  </a>
+  <p style="margin-top: 10px; font-size: 0.9em; color: #666;">
+    Conteúdos de Ciência, Educação e formação docente no seu feed.
+  </p>
+</div>
+
 ## Explorando o site
 
 Escolha por onde começar a navegar:
 
 *   <i class="fas fa-microscope" style="color: #C9A227;"></i> **[Pesquisa e Produção Científica](/pesquisa/):** Conheça minha agenda de pesquisa no PPGEC/UNIFEI, as linhas de investigação, os achados e toda a produção científica (tese em andamento, dissertação de mestrado e artigos em revistas).
+*   <i class="fab fa-youtube" style="color: #C9A227;"></i> **[Vídeos](/videos/):** Aulas, discussões e produções sobre Educação em Ciências, formação docente, PCK, Inteligências Artificiais Generativas e divulgação científica no canal do YouTube.
 *   <i class="fas fa-tasks" style="color: #C9A227;"></i> **[Questões](/questoes/):** Exercícios de Física e Matemática, do nível básico ao avançado, com resolução detalhada e diagramas.
 *   <i class="fas fa-scroll" style="color: #C9A227;"></i> **[Resumos](/resumos/):** Resumos estratégicos e objetivos de blocos de conteúdos essenciais para concursos, ENEM, olimpíadas e vestibulares.
 *   <i class="fas fa-pen-nib" style="color: #C9A227;"></i> **[Textos](/cv/):** Ensaios e reflexões sobre Ciência, Tecnologia, Sociedade e Meio Ambiente (CTSA), educação científica e formação docente.
