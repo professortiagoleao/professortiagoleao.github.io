@@ -13,8 +13,9 @@ Aqui você encontra os vídeos do canal **Prof. Tiago Leão**, com conteúdos so
 
 ## Últimos vídeos
 
-<div style="display: flex; justify-content: center; margin: 25px 0;">
-  <div style="max-width: 360px; width: 100%;">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 25px 0;">
+
+  <div style="flex: 1 1 300px; max-width: 340px; width: 100%;">
     <div style="position: relative; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
       <iframe
         src="https://www.youtube.com/embed/6MAamDMRivI"
@@ -26,6 +27,20 @@ Aqui você encontra os vídeos do canal **Prof. Tiago Leão**, com conteúdos so
       </iframe>
     </div>
   </div>
+
+  <div style="flex: 1 1 300px; max-width: 340px; width: 100%;">
+    <div style="position: relative; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+      <iframe
+        src="https://www.youtube.com/embed/fYj122IkEVM"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+        title="Prof. Tiago Leão — YouTube Shorts"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
 </div>
 
 <div style="text-align: center; margin: 35px 0;">
