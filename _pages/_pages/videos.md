@@ -18,7 +18,7 @@ Aqui você encontra os vídeos do canal **Prof. Tiago Leão**, com conteúdos so
   <div style="flex: 1 1 300px; max-width: 340px; width: 100%;">
     <div style="position: relative; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
       <iframe
-        src="https://www.youtube.com/embed/6MAamDMRivI"
+        src="https://www.youtube.com/embed/fYj122IkEVM"
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
         title="Prof. Tiago Leão — YouTube Shorts"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -31,7 +31,7 @@ Aqui você encontra os vídeos do canal **Prof. Tiago Leão**, com conteúdos so
   <div style="flex: 1 1 300px; max-width: 340px; width: 100%;">
     <div style="position: relative; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
       <iframe
-        src="https://www.youtube.com/embed/fYj122IkEVM"
+        src="https://www.youtube.com/embed/6MAamDMRivI"
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
         title="Prof. Tiago Leão — YouTube Shorts"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
