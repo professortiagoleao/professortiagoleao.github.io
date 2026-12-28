@@ -41,6 +41,6 @@ Escolha por onde começar a navegar:
 
 Minha trajetória é marcada pela experiência na docência superior e básica, atuando constantemente na Educação a Distância.
 
-Atualmente, desenvolvo pesquisas focadas na **Epistemologia da profissão docente**, **formação inicial de professores de Física** e nos **conhecimentos especializados para a docência** (PCK). 
+Atualmente, desenvolvo pesquisas voltadas à **Epistemologia da profissão docente**, à **formação inicial de professores de Física** e aos **conhecimentos especializados para a docência**, com atenção especial à **Base de Conhecimentos para o Ensino** proposta por Shulman e aos desdobramentos desse constructo.
 
 Sinta-se à vontade para explorar o site e, caso queira trocar ideias ou tenha dúvidas, entre em contato!
