@@ -70,16 +70,20 @@ Dentro desse ecossistema, minha agenda individual organiza-se em cinco eixos int
 
 ---
 
-## Questões de Pesquisa
+### Questões de Pesquisa
 
 Meus estudos são norteados pelas seguintes perguntas centrais:
 
-1.  **PCK em práticas formativas:** Quais elementos e subdomínios do Conhecimento Pedagógico de Conteúdo são expressos por licenciandos em Física ao elaborarem materiais didáticos sobre eletricidade e magnetismo?
-2.  **Integração teórico-metodológica:** Quais os potenciais e limites de um modelo integrador entre TSD, PCK e Engenharia Didática na formação inicial de professores?
-3.  **IAGs na educação científica:** Como as Inteligências Artificiais Generativas reconfiguram o saber docente no ensino de Física e Química, e quais dimensões éticas, epistemológicas e pedagógicas precisam ser incorporadas à formação?
-4.  **Epistemologia docente:** Como a prática do ensino pode ser legitimada como espaço autônomo de produção de saber, superando visões fragmentadas do conhecimento docente?
-5.  **Fundamentos histórico-filosóficos:** Como os princípios de mediação pedagógica, problematização e reflexão crítica de Vygotsky e Paulo Freire são incorporados em programas de formação inicial e continuada no Brasil?
-
+1. **PCK de professores de Física:** Quais elementos e subdomínios do **Conhecimento Pedagógico de Conteúdo (PCK)** constituem o conhecimento profissional de **professores de Física** e como são construídos ao longo da **formação inicial e continuada**, de modo a contribuir para o **ensino de Física**?
+2. **Integração teórico-metodológica:** Quais potencialidades e limites apresenta um modelo integrador entre a **Teoria das Situações Didáticas (TSD)**, o **PCK** e a **Engenharia Didática** na **formação inicial de professores**?
+3. **IAGs na educação científica:** Como as **Inteligências Artificiais Generativas** reconfiguram o **saber docente** no **ensino de Física e de Química**, e quais dimensões **éticas, epistemológicas e pedagógicas** devem ser incorporadas à **formação docente**?
+4. **Epistemologia docente:** Como legitimar a **prática de ensino** como espaço autônomo de **produção de saber docente**, superando concepções fragmentadas do **conhecimento profissional**?
+5. **Fundamentos histórico-filosóficos:** Como os princípios de **mediação pedagógica**, **problematização** e **reflexão crítica**, à luz de **Vygotsky** e **Paulo Freire**, são incorporados em programas de **formação inicial e continuada de professores** no Brasil?
+6. **Especificidade da docência em Física:** Que **habilidades e conhecimentos docentes** distinguem o **professor de Física** de professores de outras áreas, e como esses saberes podem ser construídos na **formação inicial e continuada**?
+7. **Formação e ensino de Matemática e Física:** Como qualificar a **formação inicial e continuada de professores de Matemática e de Física**, articulando **conhecimentos especializados para a docência**, **práticas investigativas** e **resolução de problemas** na **Educação Básica**?
+8. **Questões socioambientais e letramento científico:** Como integrar **questões socioambientais** e o **letramento científico** ao **ensino de Física, Matemática e Ciências** e à **formação de professores**, de modo **crítico, interdisciplinar e socialmente contextualizado**?
+9. **Formação de professores de Ciências:** Quais princípios e estratégias podem qualificar a **formação inicial e continuada de professores de Ciências**, considerando o **PCK**, os **saberes docentes**, as **práticas investigativas** e a **reflexão crítica**?
+10. **Epistemologia da ciência:** Como as concepções de **Kuhn**, **Popper** e **Bachelard** sobre **ciência**, **mudança científica**, **falseabilidade** e **obstáculos epistemológicos** podem fundamentar a **formação de professores** e o **ensino de Física, Matemática e Ciências**?
 ---
 
 ## Principais Achados e Contribuições
