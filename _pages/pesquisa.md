@@ -5,7 +5,7 @@ permalink: /pesquisa/
 author_profile: true
 ---
 
-Sou professor e pesquisador na área de **Educação em Ciências e Matemática**, com atuação voltada para a formação inicial e continuada de professores, produção de materiais didáticos e fundamentação epistemológica da docência. Minha investigação está vinculada ao **Programa de Pós-Graduação em Educação em Ciências (PPGEC)** da **Universidade Federal de Itajubá (UNIFEI)**, na linha de pesquisa *Processos Formativos e Práticas Pedagógicas* e no grupo **PFECiM**.
+Sou professor e pesquisador na área de **Educação em Ciências e Matemática**, com atuação voltada para a formação inicial e continuada de professores de Física e Matemática e fundamentação epistemológica da docência. Minha investigação está vinculada ao **Programa de Pós-Graduação em Educação em Ciências (PPGEC)** da **Universidade Federal de Itajubá (UNIFEI)**, na linha de pesquisa *Processos Formativos e Práticas Pedagógicas* e no grupo  Grupo de Pesquisa em Práticas Formativas e Educativas em Ciências e Matemática (**PFECiM**).
 
 <div style="border-left: 4px solid #00e5c3; background-color: #f4f4f4; padding: 15px; margin: 25px 0; border-radius: 0 8px 8px 0;">
   <strong>Compromisso de pesquisa:</strong> articular teoria e prática na formação docente, reconhecendo o professor como um <b>agente epistêmico</b> — produtor legítimo de saberes — e defendendo a democratização do acesso crítico ao conhecimento científico como instrumento de equidade socioambiental.
@@ -36,9 +36,9 @@ Entre os objetivos do PPGEC, destacam-se:
 
 ### Processos Formativos e Práticas Pedagógicas
 
-Esta linha contempla investigações que problematizam processos formativos e práticas pedagógicas no contexto da Educação em Ciências em **espaços escolares e não escolares**. As pesquisas voltadas para espaços escolares investigam tanto a Educação Básica quanto o Ensino Superior, especialmente no que se refere à **formação inicial e continuada de professores**, aos saberes docentes e às metodologias de ensino.
+Esta linha contempla investigações que problematizam **processos formativos** e **práticas pedagógicas** no contexto da **Educação em Ciências** em espaços escolares e não escolares. As pesquisas voltadas para espaços escolares investigam tanto a **Educação Básica** quanto o **Ensino Superior**, sobretudo no que se refere à **formação inicial e continuada de professores**, aos **saberes docentes**, especialmente a partir da **Base de Conhecimentos para o Ensino de Shulman**, e às **metodologias de ensino**.
 
-É nessa linha que se inserem diretamente os meus estudos sobre **Conhecimento Pedagógico de Conteúdo (PCK/CPC)**, práticas formativas de elaboração de materiais didáticos, Teoria das Situações Didáticas, Engenharia Didática e os impactos das Inteligências Artificiais Generativas na formação docente.
+É nessa linha que se inserem diretamente os meus estudos sobre **Conhecimento Pedagógico de Conteúdo (PCK/CPC)**, **práticas formativas de elaboração de materiais didáticos**, **Teoria das Situações Didáticas**, **Engenharia Didática** e os impactos das **Inteligências Artificiais Generativas** na **formação docente**.
 
 ---
 
