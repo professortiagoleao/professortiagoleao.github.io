@@ -11,9 +11,9 @@ redirect_from:
 
 ## Sobre mim
 
-Sou professor e pesquisador na área de Educação em Ciências e Matemática. Possuo Licenciatura em Física (UNIFEI) e em Matemática (UNINTER), Mestrado em Educação em Ciências (UNIFEI), além de Especializações em Tutoria em Educação a Distância (UFMS), atualemnte estou realizando uma pós graduação em Educação em Ciências e Matemática (IFSP). Em março de 2027, iniciarei meu doutorado em Educação em Ciências na Universidade Federal de Itajubá.
+Sou professor e pesquisador na área de Educação em Ciências e Matemática. Possuo Licenciatura em Física (UNIFEI) e em Matemática (UNINTER), Mestrado em Educação em Ciências (UNIFEI), além de Especializações em Tutoria em Educação a Distância (UFMS), atualmente estou realizando uma pós graduação em Educação em Ciências e Matemática (IFSP). Em março de 2027, iniciarei meu doutorado em Educação em Ciências na Universidade Federal de Itajubá.
 
-Atualmente, atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Pouso Alegre (nas licenciaturas em Matemática e Química) e como professor da Educação Básica na Secretaria de Estado de Educação de Minas Gerais (SEEMG). Na UNIFEI, exerço a função de mediador a distância na pós-graduação *Ciência é 10* (C10), tendo atuado também na graduação em Física (licenciatura EaD) e no curso de especialização Metodologias Ativas para Docência na Eduação Básica - MADEB.
+No momento atuo como Professor Substituto EBTT no IF Sul de Minas – Campus Pouso Alegre (nas licenciaturas em Matemática e Química) e como professor da Educação Básica na Secretaria de Estado de Educação de Minas Gerais (SEEMG). Na UNIFEI, exerço a função de mediador a distância na pós-graduação *Ciência é 10* (C10), tendo atuado também na graduação em Física (licenciatura EaD) e no curso de especialização Metodologias Ativas para Docência na Eduação Básica - MADEB.
 
 <div style="margin: 25px 0; text-align: left;">
   <a href="https://www.instagram.com/prof_tiago_leao" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.15); font-size: 1em;">
